@@ -17,8 +17,3 @@ Timing follows the Volopay brief exactly. Replace any personal detail that is no
 ## 5. The money — 45 seconds
 "Our initial model is a subscription for small and medium-sized businesses. A proposed launch price is ₹999 per month for up to 25 employees, with a higher tier for larger teams. Our per-customer infrastructure cost at early scale is estimated at ₹100 to ₹250 per month, excluding payment fees, support and founder time; this is a planning estimate that must be validated with actual hosting usage. We will reach our first 100 customers through founder-led outreach to startups, HR communities, accountants and small-business consultants, supported by product demos and referral partnerships. In year one, the goal is to validate retention and serve 100 paying businesses. In year three, the goal is to expand integrations, reporting and multi-location support while building a sustainable customer base."
 
-## Important recording notes
-- Keep the video under 5 minutes.
-- Do not present the proposed price or infrastructure estimate as actual measured results.
-- Use only genuine, shareable work examples and verified performance numbers.
-- Show the deployed app and live Claude-to-MCP interaction; a local-only demo is not sufficient for final submission.
